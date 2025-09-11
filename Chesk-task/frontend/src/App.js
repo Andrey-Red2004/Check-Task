@@ -6,7 +6,7 @@ function App() {
             <Header />
             <Stats tasks={tasks} />
             <AddTaskForm />
-            <TaskList tasks={tasks} />
+            <TaskList tasks={tasks} onDelete={handleDeleteTask} onEdit={handleEditTask} />
         </div>
     );
 }
